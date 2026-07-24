@@ -8,7 +8,8 @@
   <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy">
   <img src="https://img.shields.io/badge/Matplotlib-Visualization-orange">
   <img src="https://img.shields.io/badge/Seaborn-EDA-success">
-</p>---
+</p>
+
 
 📖 𝐎𝐯𝐞𝐫𝐯𝐢𝐞𝐰
 
@@ -42,9 +43,7 @@ https://www.kaggle.com/datasets/gauthamp10/google-playstore-apps
 
 🛠️ 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐔𝐬𝐞𝐝
 
-Tool| Purpose
-Python| Programming
-Pandas| Data Cleaning & Manipulation
+Tool| Purpose                                                                                                                         Python| Programming                                                                                                                   Pandas| Data Cleaning & Manipulation
 NumPy| Numerical Computing
 Matplotlib| Data Visualization
 Seaborn| Statistical Visualization
@@ -94,8 +93,7 @@ Business Insights
 
 The project includes:
 
-• Distribution Analysis
-• Category Analysis
+• Distribution Analysis                                                                                                               • Category Analysis
 • Rating Analysis
 • Price Analysis
 • Install Analysis
